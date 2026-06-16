@@ -1,2 +1,2 @@
 # RAM-Clasification-Analyst-System-Data-Mining-
-gugugaga h3h3
+Sistem Data Mining untuk menganalisis perbandingan value RAM dalam 3 kategori (low-end, mid-range, dan high-end).
